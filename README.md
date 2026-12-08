@@ -22,12 +22,4 @@
 
   <br/>
 
-  ## GitHub Stats
-  
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=xenophidiadae&show_icons=true&theme=dark&include_all_commits=true&count_private=true" alt="Main Stats" />
-
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=xenophidiadae&theme=dark&layout=compact" alt="Top Langs" />
-
-  <br/>
-
 </div>
